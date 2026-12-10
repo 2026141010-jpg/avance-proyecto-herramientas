@@ -1,0 +1,18 @@
+# Credenciales y configuracion local
+.env
+.env.*
+!.env.example
+*.local
+
+# Python y pruebas
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
