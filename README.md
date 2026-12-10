@@ -7,7 +7,9 @@ Crea y gestiona un repositorio compartido con el avance de un proyecto de curso
 - Gaspar Ñahuincopa Jhon E.
 
 # avance actual
-- Avance actualizado desde main.
+- **Alanya Reymundo Franklin:** Rama `feature/Alanya` integrada a `main` y archivo de avance registrado en `/avances`.
+- **Crispin Salvatierra Roly E.:** Avance inicial registrado y revisado.
+- **Gaspar Ñahuincopa Jhon E.:** Archivo `avance-gaspar.md` creado y fusionado desde `feature/Gaspar`.
 
 # cómo correrlo o revisarlo
 - Abre este repositorio en GitHub para revisar los archivos y avances.
