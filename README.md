@@ -7,7 +7,7 @@ Crea y gestiona un repositorio compartido con el avance de un proyecto de curso
 - Gaspar Ñahuincopa Jhon E.
 
 # avance actual
-- Avance actualizado desde main
+- Avance actualizado desde main por Crispin
 
 # cómo correrlo o revisarlo
 - Abre este repositorio en GitHub para revisar los archivos y avances.
